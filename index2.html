@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Responsive Website</title>
+  <style>
+    /* ------------------------
+       BASIC STYLES
+    -------------------------*/
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: Arial, sans-serif;
+      line-height: 1.6;
+    }
+
+    header {
+      background: #ff0000;
+      color: #fff;
+      text-align: center;
+      padding: 20px;
+    }
+
+    nav {
+      background: #222;
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+    }
+
+    nav a {
+      color: #fff;
+      text-decoration: none;
+      padding: 15px 20px;
+      display: block;
+    }
+
+    nav a:hover {
+      background: #ff0000;
+    }
+
+    .hero {
+      background: url('https://via.placeholder.com/1200x400') no-repeat center/cover;
+      color: white;
+      text-align: center;
+      padding: 100px 20px;
+    }
+
+    .hero h1 {
+      font-size: 2.5rem;
+      background: rgba(0,0,0,0.5);
+      display: inline-block;
+      padding: 10px 20px;
+      border-radius: 5px;
+    }
+
+    .container {
+      display: flex;
+      flex-wrap: wrap;
+      padding: 20px;
+      gap: 20px;
+    }
+
+    .card {
+      background: #f5f5f5;
+      border-radius: 8px;
+      box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+      padding: 20px;
+      flex: 1 1 calc(33.33% - 40px);
+      text-align: center;
+    }
+
+    .card img {
+      width: 100%;
+      border-radius: 8px;
+    }
+
+    footer {
+      background: #222;
+      color: white;
+      text-align: center;
+      padding: 15px;
+      margin-top: 20px;
+    }
+
+    /* ------------------------
+       RESPONSIVE PART
+    -------------------------*/
+
+    /* Tablet size (max 992px) */
+    @media (max-width: 992px) {
+      .card {
+        flex: 1 1 calc(50% - 40px);
+      }
+      .hero h1 {
+        font-size: 2rem;
+      }
+    }
+
+    /* Mobile size (max 600px) */
+    @media (max-width: 600px) {
+      nav {
+        flex-direction: column;
+      }
+
+      .hero {
+        padding: 60px 10px;
+      }
+
+      .hero h1 {
+        font-size: 1.5rem;
+      }
+
+      .card {
+        flex: 1 1 100%;
+      }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>My Responsive Website</h1>
+  </header>
+
+  <nav>
+    <a href="#">Home</a>
+    <a href="#">About</a>
+    <a href="#">Services</a>
+    <a href="#">Contact</a>
+  </nav>
+
+  <section class="hero">
+    <h1>Welcome to My Website</h1>
+  </section>
+
+  <section class="container">
+    <div class="card">
+      <img src="https://via.placeholder.com/300x200" alt="Image 1" />
+      <h3>Card Title 1</h3>
+      <p>This is a responsive design example card.</p>
+    </div>
+
+    <div class="card">
+      <img src="https://via.placeholder.com/300x200" alt="Image 2" />
+      <h3>Card Title 2</h3>
+      <p>This is a responsive design example card.</p>
+    </div>
+
+    <div class="card">
+      <img src="https://via.placeholder.com/300x200" alt="Image 3" />
+      <h3>Card Title 3</h3>
+      <p>This is a responsive design example card.</p>
+    </div>
+  </section>
+
+  <footer>
+    &copy; 2025 Responsive Design | All Rights Reserved
+  </footer>
+<!-- <p>কিভাবে কাজ করে:
+
+Desktop: তিনটি card এক লাইনে থাকবে
+
+Tablet (max-width: 992px): দুইটি card এক লাইনে
+
+Mobile (max-width: 600px): একটির নিচে একটি card
+
+Navbar মোবাইলে উল্লম্বভাবে (column আকারে) চলে যাবে</p> -->
+</body>
+</html>
